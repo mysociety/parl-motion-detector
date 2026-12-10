@@ -1,7 +1,7 @@
 title: Motions
 description: Motions extracted from parliamentary debates
 custom:
-  row_count: 14708
+  row_count: 14733
 path: motions.parquet
 name: motions
 profile: data-resource
@@ -74,4 +74,4 @@ schema:
       - house-of-commons
       - scottish-parliament
     example: house-of-commons
-hash: 717a7bde6c33ade094aa74f068905b08
+hash: a53a70d338d936f4b6a9e3ade9b6a9e1
