@@ -1,7 +1,7 @@
 title: Agreements
 description: dataset of agreements extracted from parliamentary debates
 custom:
-  row_count: 8801
+  row_count: 8806
 path: agreements.parquet
 name: agreements
 profile: data-resource
@@ -84,4 +84,4 @@ schema:
       - house-of-commons
       - scottish-parliament
     example: house-of-commons
-hash: 2fdc7478a54c58c981cb591ed057fd4f
+hash: aa48fd22958ffe3ee4d3dd490f2e4735
